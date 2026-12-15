@@ -2,11 +2,11 @@
   "Configurations": [
     {
       "Board": "EoRa-HUB-900TB",
-      "Version": "2.1.0-s3",
+      "Version": "2.1.1-s3",
       "URL": "https://raw.githubusercontent.com/epsilon-automacao/gateway-v2/main/firmware.bin",
-      "Size": 1113024,
-      "MD5": "2fafed909937fb896b42dd8436468ad5",
-      "SHA256": "7d13af833df09a6d753bd8985ba0ca947806770338d6d7cace579a442679814d",
+      "Size": 1129264,
+      "MD5": "eb42b50982e4bb380d94cb5be0cf5048",
+      "SHA256": "59ae3ca2856349621a40a21d04c00ee399725c755539e481b70228e457b19c8b",
       "dispositivos_id": [
         "broadcast"
       ]
